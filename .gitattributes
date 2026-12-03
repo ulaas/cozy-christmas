@@ -1,0 +1,2 @@
+# Keep every text file with the line endings it was written with, on any machine.
+* text=auto eol=lf

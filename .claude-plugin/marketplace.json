@@ -1,0 +1,6 @@
+{
+  "name": "cozy-christmas",
+  "description": "Cozy Christmas: a fireside living room for Claude Code that follows what the session is doing. Created by Dominik Juršić, maintained by ulaas.",
+  "owner": { "name": "ulaas", "url": "https://github.com/ulaas" },
+  "plugins": [{ "name": "cozy-christmas", "source": "./" }]
+}

@@ -1,0 +1,16 @@
+# Written by Claude Code beside a mod it loads from this folder
+.claude-plugin/types/
+.in_use/
+.mcpb-cache/
+
+# The operating system's and editors' own
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+.vscode/
+.idea/
+
+*.log
+node_modules/

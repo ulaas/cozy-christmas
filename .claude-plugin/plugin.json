@@ -1,0 +1,8 @@
+{
+  "name": "cozy-christmas",
+  "version": "0.4.0",
+  "description": "A cozy Christmas look: a fireside living room with a crackling fire, hanging stockings and a lit tree that follows what the session is doing. A 3D room, warm colours and a hearth soundscape in the desktop app; a pixel-art room in the terminal.",
+  "author": { "name": "Dominik Juršić", "url": "https://github.com/Dominik2507" },
+  "homepage": "https://github.com/ulaas/cozy-christmas",
+  "repository": "https://github.com/ulaas/cozy-christmas"
+}
